@@ -1,2 +1,2 @@
 Welcome to the SkinText-Web wiki!
-Azure Webhook Test
+Azure Webhook Test2
